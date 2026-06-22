@@ -1,5 +1,9 @@
 # Interaction Between Development Intensity: Spatial Weight Matrices
 
+## Contribution
+
+This paper introduces a correlation-based spatial weight matrix for representing the direction and strength of dependencies among job and worker densities. Twin Cities block-level models for 2002–2017 show that this empirically derived matrix predicts land-use patterns more effectively than conventional adjacency and accessibility matrices.
+
 ## Bibliographic Information
 
 - Row ID: `paper-2023-05`

@@ -4,6 +4,13 @@
 
 This paper introduces a correlation-based spatial weight matrix for representing the direction and strength of dependencies among job and worker densities. Twin Cities block-level models for 2002–2017 show that this empirically derived matrix predicts land-use patterns more effectively than conventional adjacency and accessibility matrices.
 
+## License
+
+Author-created code and scripts are licensed under MIT. Repository-created
+documentation and derived data are licensed under CC BY 4.0. The paper PDF
+under `paper/` retains its published article terms, and any third-party source
+material is not relicensed here.
+
 ## Bibliographic Information
 
 - Row ID: `paper-2023-05`
